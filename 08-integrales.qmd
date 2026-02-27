@@ -1394,13 +1394,7 @@ Veamos ahora cómo calcular el area encerrada por la curva polar $r=3\operatorna
 = \frac{9}{2}\pi.
 \end{align*}
 
-:::{.content-visible when-format="html"}
-![Area encerrada por la curva polar $r=3\operatorname{sen}(2\theta)$.](img/integrales/area-curva-polar.png)
-:::
-
-:::{.content-visible unless-format="html"}
-![Area encerrada por la curva polar $r=3\operatorname{sen}(2\theta)$.](img/integrales/area-curva-polar.pdf)
-:::
+![Area encerrada por la curva polar $r=3\operatorname{sen}(2\theta)$.](img/integrales/area-curva-polar){width=400}
 :::
 
 ### Cálculo del area encerrada por dos curvas en coordenadas polares
@@ -1414,11 +1408,11 @@ $$
 $$
 
 :::{.content-visible when-format="html"}
-![Area encerrada entre dos curvas polares$.](img/integrales/area-entre-curvas-polares.png)
+![Area encerrada entre dos curvas polares.](img/integrales/area-entre-curvas-polares.png)
 :::
 
 :::{.content-visible unless-format="html"}
-![Area encerrada entre dos curvas polares$.](img/integrales/area-entre-curvas-polares.pdf)
+![Area encerrada entre dos curvas polares.](img/integrales/area-entre-curvas-polares.pdf)
 :::
 
 En general, cuando $f$ es mayor que $g$ en algunos subintervalos de $I$ y menor en otros, habrá que descomponer el intervalo de integración en subintervalos donde la diferencia $f-g$ sea sea positiva o negativa, integrar $f-g$ en los intervalos donde la diferencia es positiva, integrar $-(f-g)=g-f$ en los intervalos donde la diferencia es negativa, y finalmente, sumar las areas correspondientes a cada subintervalo.
@@ -1442,13 +1436,7 @@ Así pues, el intervalo de integración es $[-\frac{\pi}{3},\frac{\pi}{3}]$. Com
 &= \pi.
 \end{align*}
 
-:::{.content-visible when-format="html"}
-![Area encerrada entre las curvas polares $r=3\cos(\theta)$ y $r=1+\cos(\theta)$.](img/integrales/area-entre-curvas-polares-2.svg){width=600}
-:::
-
-:::{.content-visible unless-format="html"}
-![Area encerrada entre las curvas polares $r=3\cos(\theta)$ y $r=1+\cos(\theta)$.](img/integrales/area-entre-curvas-polares-2.pdf)
-:::
+![Area encerrada entre las curvas polares $r=3\cos(\theta)$ y $r=1+\cos(\theta)$.](img/integrales/area-entre-curvas-polares-2){width=400}
 :::
 
 ## Integrales impropias
@@ -1468,7 +1456,7 @@ siempre que este límite exista, en cuyo caso se dice que la integral impropia c
 Del mismo modo, si $f$ es integrable en $I=[t,a]$ para $\forall t<a$, se define la _integral impropia_ de $f$ en el intervalo $(-\infty, a]$ como el límite
 
 $$
-\int_{-\infty}^a f(x)\,dx = \lim_{t\to\infty} \int_t^a f(x)\,dx.
+\int_{-\infty}^a f(x)\,dx = \lim_{t\to-\infty} \int_t^a f(x)\,dx.
 $$
 
 Finalmente, si $\int_{-\infty}^a f(x)\,dx$ y $\int_a^\infty f(x)\,dx$ convergen, se define la _integral impropia_ de $f$ en el intervalo $(-\infty, \infty)$ como
@@ -1481,7 +1469,7 @@ $$
 Para funciones positivas en los dominios de integración, estas integrales impropias pueden interpretarse también como áreas. En particular, $\int_a^\infty f(x)\,dx$ es el area encerrada por la gráfica de $f$ y el eje $x$ en el intervalo $[a,\infty)$, $\int_{-\infty}^\infty f(x)\,dx$ es el area encerrada por la gráfica de $f$ y el eje $x$ en el intervalo $(-\infty,a]$ y $\int_{-\infty}^\infty f(x)\,dx$ es el area encerrada por la gráfica de $f$ y el eje $x$ en todo $\mathbb{R}$.
 
 :::{#exm-integrales-impropias-1}
-La integral impropia de la función $f(x)=\frac{1}{x^2}$ converge en el intervalo $[1,\infty]$ ya que 
+La integral impropia de la función $f(x)=\frac{1}{x^2}$ converge en el intervalo $[1,\infty)$ ya que 
 
 $$
 \int_1^\infty \frac{1}{x^2}\,dx = \lim_{t\to\infty} \int_1^t \frac{1}{x^2}\,dx = \lim_{t\to\infty}\left[\frac{-1}{x}\right]_1^t = \lim_{n\to\infty} 1-\frac{1}{t} = 1.
@@ -1489,7 +1477,7 @@ $$
 
 Por tanto, el área que queda encerrada por la gráfica de $f$ y el eje $x$ por encima de $1$ es finita y vale $1$.
 
-Sin embargo, la integral impropia de la función $g(x)=\frac{1}{x}$ diverge en el intervalo $[1,\infty]$ ya que 
+Sin embargo, la integral impropia de la función $g(x)=\frac{1}{x}$ diverge en el intervalo $[1,\infty)$ ya que 
 
 $$
 \int_1^\infty \frac{1}{x}\,dx = \lim_{t\to\infty} \int_1^t \frac{1}{x}\,dx = \lim_{t\to\infty}\left[\ln(x)\right]_1^t = \lim_{n\to\infty} \ln(t) = \infty.
@@ -1520,7 +1508,7 @@ siempre que este límite exista, en cuyo caso se dice que la integral impropia c
 :::
 
 :::{#exm-integrales-impropias-2}
-La función $f(x)=\frac{1}{\sqrt{x}}$ no está definida en $x=0$, pero podemos calcular su integral impropia en el intervalo $[0,1]$.
+La función $f(x)=\frac{1}{\sqrt{x}}$ no está definida en $x=0$, pero podemos calcular su integral impropia en el intervalo $(0,1]$.
 
 $$
 \int_0^1 \frac{1}{\sqrt{x}}\,dx 
