@@ -35,7 +35,7 @@ En este capítulo estudiaremos estas sumas infinitas y veremos técnicas para ca
 
 :::{#def-serie}
 ## Serie
-Dada una sucesión de números reales $(a_n)_{n=1}^\infty$, se llama _serie_ de término general $a_n$ a la sucesión $(A_n)_{n=1}^\infty$, cuyos términos se obtienen sumando consecutivamente los $n$ primeros términos de $(a_n)_{n=1}^\infty$, es decir,
+Dada una sucesión de números reales $(a_n)_{n=1}^\infty$, se llama _serie_ de término general $a_n$ a la sucesión $(A_n)_{n=1}^\infty$, cuyos términos se obtienen sumando los $n$ primeros términos de $(a_n)_{n=1}^\infty$, es decir,
 
 $$
 (A_n)_{n=1}^\infty= \left(\sum_{i=1}^na_i\right)_{n=1}^\infty.
@@ -45,7 +45,7 @@ El número $A_n=\sum_{i=1}^n a_i$ se llama _suma parcial de orden_ $n$ de la ser
 :::
 
 :::{.callout-important}
-Debe quedar claro que una serie no es una suma, sino una sucesión cuyos términos se forman mediante sumas de los términos de otra sucesión. Por tanto, todos lo visto en el [capítulo de sucesiones](https://aprendeconalf.es/analisis-manual/sucesiones.html) es válido también para series.
+Debe quedar claro que una serie no es una suma, sino una sucesión cuyos términos se forman mediante sumas de los términos de otra sucesión. Por tanto, todo lo visto en el [capítulo de sucesiones](https://aprendeconalf.es/analisis-manual/sucesiones.html) es válido también para series.
 :::
 
 :::{#exm-serie}
@@ -60,35 +60,6 @@ A_n &= 1+\frac{1}{2}+\frac{1}{3}+\cdots \frac{1}{n} = \sum_{i=1}^n\frac{1}{i}
 \end{align*}
 
 Esta serie se conoce como _serie armónica_. En la siguiente gráfica se puede apreciar cómo evoluciona la sucesión de sus sumas parciales.
-<!-- 
-::: {.content-visible when-format="html"}
-<div id="ggb-serie-armonica"></div>
-
-<script>
-var params = {
-            "appName": "graphing", 
-            "width": 600, 
-            "height": 450, 
-            "showToolBar": false, 
-            "showAlgebraInput": false, 
-            "showMenuBar": false,
-            "borderColor": "#FFFFFF",
-            "enableRightClick": false,
-            "enableLabelDrags": false,
-            "enableShiftDragZoom": false,
-            "showZoomButtons": false,
-            "showResetIcon": true,
-            //"showFullscreenButton": true,
-            "transparentGraphics": true,
-            "material_id":"efjzy9kw"
-            };
-    var ggbApplet1 = new GGBApplet(params, true);
-    window.addEventListener("load", function() { 
-        ggbApplet1.inject('ggb-serie-armonica');
-    });
-</script>
-:::
-::: -->
 
 ![Serie armónica](img/series/serie-armonica){width=60%}
 
@@ -98,7 +69,7 @@ var params = {
 En ocasiones es posible expresar el valor de la suma parcial de orden $n$ mediante una fórmula explícita que depende de $n$ y que se conoce como _forma cerrada_ de la serie. Si una serie puede expresarse mediante una forma cerrada, resulta más rápido calcular el valor de la suma parcial de orden $n$ mediante la forma cerrada, que haciendo la propia suma de los $n$ primeros términos de la sucesión.
 
 :::{#exm-serie-forma-cerrada}
-Dada la serie $\sum n$, su suma parcial de orden $n$ $A_n=\sum_{i=1}^n n$ puede expresarse mediante la forma cerrada $A_n = \frac{1}{2}n(n+1)$.
+Dada la serie $\sum n$, su suma parcial de orden $n$ $A_n=\sum_{i=1}^n i$ puede expresarse mediante la forma cerrada $A_n = \frac{1}{2}n(n+1)$.
 :::
 
 ## Convergencia de series
@@ -108,54 +79,26 @@ Dada la serie $\sum n$, su suma parcial de orden $n$ $A_n=\sum_{i=1}^n n$ puede 
 Se dice que una serie $\sum a_n$ es _convergente_, o que la sucesión $(a_n)_{n=1}^\infty$ es sumable, si la sucesión de las sumas parciales $\left(\sum_{i=1}^n a_i\right)_{n=1}^\infty$ es convergente, y en tal caso, utilizaremos la notación $\sum_{n=1}^\infty a_n$ para referirnos a su límite.
 
 $$
-\sum_{n=1}^{\infty} a_n=\lim A_n = \lim_{n\to\infty} \sum_{i=1}^n a_i.
+\sum_{n=1}^{\infty} a_n=\lim_{n\to\infty} A_n = \lim_{n\to\infty} \sum_{i=1}^n a_i.
 $$
 :::
 
 Si una serie no es convergente, se dice que es _divergente_.
 
-A veces interesa considerar series que empiezan en un índice distinto de 1. En tal caso, se usará la notación $\sum_{n\geq k}a_n$ para referirse a la serie, y $\sum_{n=k}^\infty a_n$ para referirse a su límite.
+A veces interesa considerar series que empiezan en un índice distinto de 0 o 1. En tal caso, se usará la notación $\sum_{n\geq k}a_n$ para referirse a la serie, y $\sum_{n=k}^\infty a_n$ para referirse a su límite.
 
 :::{#exm-serie-paradoja-zenon}
 Veamos que la serie $\sum \left(\frac{1}{2}\right)^n$ de la paradoja de la dicotomía de Zenon converge. 
 
 $$
-\sum_{i=1}^n \left(\frac{1}{2}\right)^i = 1 + \frac{1}{2} + \cdots +\frac{1}{2^n} = \frac{1-\frac{1}{2^{n+1}}}{1-\frac{1}{2}} = 2-\frac{1}{2^n}.
+\sum_{i=0}^n \left(\frac{1}{2}\right)^i = 1 + \frac{1}{2} + \cdots +\frac{1}{2^n} = \frac{1-\frac{1}{2^{n+1}}}{1-\frac{1}{2}} = 2-\frac{1}{2^n}.
 $$
 
 Y, por tanto, 
 
 $$
-\sum_{n=1}^\infty \left(\frac{1}{2}\right)^n = \lim_{n\to\infty} \sum_{i=1}^n \left(\frac{1}{2}\right)^i = \lim_{n\to\infty} 2-\frac{1}{2^n} = 2.
+\sum_{n=0}^\infty \left(\frac{1}{2}\right)^n = \lim_{n\to\infty} \sum_{i=0}^n \left(\frac{1}{2}\right)^i = \lim_{n\to\infty} 2-\frac{1}{2^n} = 2.
 $$
-
-<!-- ::: {.content-visible when-format="html"}
-<div id="ggb-series-paradoja-zenon"></div>
-
-<script>
-var params = {
-            "appName": "graphing", 
-            "width": 600, 
-            "height": 450, 
-            "showToolBar": false, 
-            "showAlgebraInput": false, 
-            "showMenuBar": false,
-            "borderColor": "#FFFFFF",
-            "enableRightClick": false,
-            "enableLabelDrags": false,
-            "enableShiftDragZoom": false,
-            "showZoomButtons": false,
-            "showResetIcon": true,
-            //"showFullscreenButton": true,
-            "transparentGraphics": true,
-            "material_id":"nh59tcxp"
-            };
-    var ggbApplet2 = new GGBApplet(params, true);
-    window.addEventListener("load", function() { 
-        ggbApplet2.inject('ggb-series-paradoja-zenon');
-    });
-</script>
-::: -->
 
 ![Serie de la paradoja de Zenón](img/series/serie-paradoja-zenon){width=60%}
 
@@ -236,13 +179,15 @@ b. La serie $\sum (c\cdot a_n)$ es convergente y $\sum_{n=1}^\infty (c\cdot a_n)
 :::{.callout-note collapse="true"}
 ## Demostración
 :::{.proof}
-Sean $(A_n)_{n=1}^\infty$ y $(B_n)_{n=1}^\infty$ las sucesiones de las sumas parciales de $\sum a_n$ y $\sum b_n$ respectivamente. Si $\sum a_n$ y $\sum b_n$ convergen, entonces $(A_n)_{n=1}^\infty$ y $(B_n)_{n=1}^\infty$ convergen y, por las propiedades de las sucesiones convergentes, $(A_n+B_n)_{n=1}^\infty$ converge, y además
+Sean $(A_n)_{n=1}^\infty$ y $(B_n)_{n=1}^\infty$ las sucesiones de las sumas parciales de $\sum a_n$ y $\sum b_n$ respectivamente. Si $\sum a_n$ y $\sum b_n$ convergen, entonces $(A_n)_{n=1}^\infty$ y $(B_n)_{n=1}^\infty$ convergen y, por [las propiedades de las sucesiones convergentes](https://aprendeconalf.es/analisis-manual/04-sucesiones.html#prp-algebra-limites-sucesiones), $(A_n+B_n)_{n=1}^\infty$ converge, y además
 
 $$
 \lim_{n\to\infty} A_n+B_n = \lim_{n\to\infty}A_n+\lim_{n\to\infty}B_n.
 $$
 
 En consecuencia, $\sum (a_n+b_n)$ converge y $\sum_{n=1}^\infty (a_n+b_n) = \sum_{n=1}^\infty a_n+\sum_{n=1}^\infty b_n$.
+
+Del mismo modo, por las propiedades de las sucesiones convergentes, $(c\cdot A_n)_{n=1}^\infty$ converge y $\lim_{n\to\infty} c\cdot A_n = c\cdot \lim_{n\to\infty} A_n$, por lo que $\sum (c\cdot a_n)$ converge y $\sum_{n=1}^\infty (c\cdot a_n) = c\sum_{n=1}^\infty a_n$.
 :::
 :::
 
@@ -274,7 +219,7 @@ Dada una serie $\sum a_n$, si $\lim_{n\to\infty} a_n \neq 0$, entonces la serie 
 :::{.proof}
 Probaremos que si la serie converge, entonces $\lim_{n\to\infty}=0$. 
 
-Sea $(A_n)_{n=1}^\infty$ la sucesión de las sumas parciales de de $\sum a_n$. Si la serie $\sum a_n$ es convergente, entonces existe $\lim_{n\to\infty}A_n=l$, y por las propiedades de las colas de sucesiones, también se cumple que $\lim_{n\to\infty}A_{n-1}=l$. 
+Sea $(A_n)_{n=1}^\infty$ la sucesión de las sumas parciales de de $\sum a_n$. Si la serie $\sum a_n$ es convergente, entonces existe $\lim_{n\to\infty}A_n=l$, y por las [propiedades de las colas de sucesiones](https://aprendeconalf.es/analisis-manual/04-sucesiones.html#prp-convergencia-cola-sucesion), también se cumple que $\lim_{n\to\infty}A_{n-1}=l$. 
 
 Por otro lado, como $a_n=A_n-A_{n-1}$ $\forall n\geq 2$, se deduce que 
 
@@ -322,7 +267,7 @@ La serie $\sum \frac{1}{2^n}$ de la paradoja de la dicotomía de Zenon es una se
 La suma parcial de orden $n$ de una serie geométrica $\sum ar^n$ es 
 
 $$
-A_n = \sum_{i=0}^n = a\frac{1-r^{n+1}}{1-r}
+A_n = \sum_{i=0}^n ar^i= a\frac{1-r^{n+1}}{1-r}
 $$
 :::
 
@@ -338,13 +283,13 @@ $$
 Si multiplicamos $A_n$ por la razón de las serie se obtiene
 
 $$
-rA_n = ar + ar^2 + ar^3 + \cdots + ar^n + a^{n+1}.
+rA_n = ar + ar^2 + ar^3 + \cdots + ar^n + ar^{n+1}.
 $$
 
 Y si restamos las dos expresiones anteriores se obtiene
 
 $$
-A_n-rA_n = a - a^{n+1} \Leftrightarrow A_n = \frac{a-a^{n+1}}{1-r}.
+A_n-rA_n = a - ar^{n+1} \Leftrightarrow A_n = \frac{a-ar^{n+1}}{1-r} = a\frac{1-r^{n+1}}{1-r}.
 $$
 :::
 :::
@@ -354,7 +299,7 @@ La suma parcial de orden $10$ de la serie $\sum \frac{1}{2^n}$ es $A_n = \sum_{i
 :::
 
 :::{#cor-convergencia-series-geometricas}
-Una serie geométrica $\sum ar^n$ de razón $r$ converge si y solo si $|r|<1$.
+Una serie geométrica $\sum ar^n$ de razón $r$ converge si y solo si $|r|<1$, y en tal caso, $\sum_{n=0}^\infty ar^n = \frac{a}{1-r}$.
 :::
 
 :::{.callout-note collapse="true"}
