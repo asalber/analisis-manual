@@ -686,7 +686,7 @@ $$
 \end{gathered}
 $$
 
-lo cual es cierto $\forall n\in\mathbb{N}$, por que, en particular, $n+1\geq n+\frac{1}{n}$.
+lo cual es cierto $\forall n\in\mathbb{N}$, porque, en particular, $n+1\geq n+\frac{1}{n}$.
 
 Por otro lado, 
 
@@ -824,7 +824,7 @@ Del mismo modo que hemos estudiado las series que se obtienen a partir de una su
 :::{#def-serie-funcional}
 ## Serie funcional
 Dada una sucesión de funciones $(f_n)_{n=1}^\infty$, 
-se llama _serie de funciones_  o _serie funcional_ de término general $f_n$ a la sucesión $(F_n)_{n=1}^\infty$, cuyos términos se obtienen sumando consecutivamente las $n$ primeras funciones de $(f_n)_{n=1}^\infty$, es decir,
+se llama _serie de funciones_  o _serie funcional_ de término general $f_n$ a la sucesión $(F_n)_{n=1}^\infty$, cuyos términos se obtienen sumando las $n$ primeras funciones de $(f_n)_{n=1}^\infty$, es decir,
 
 $$
 (F_n)_{n=1}^\infty= \left(\sum_{i=1}^nf_i\right)_{n=1}^\infty.

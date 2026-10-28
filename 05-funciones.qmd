@@ -623,6 +623,169 @@ como la función inversa de la función tangente.
 - $\cos x + \cos y = 2 \cos \dfrac{x+y}{2}\cos\dfrac{x-y}{2}$
 - $\cos x - \cos y = -2 \operatorname{sen} \dfrac{x+y}{2}\operatorname{sen}\dfrac{x-y}{2}$
 
+## Funciones hiperbólicas
+
+Se definen a partir de la función exponencial y guardan muchas analogías con las funciones trigonométricas. Su nombre se debe a que, al igual que el punto $(\cos t, \operatorname{sen} t)$ recorre la circunferencia $x^2+y^2=1$, el punto $(\cosh t, \operatorname{senh} t)$ recorre la rama derecha de la hipérbola $x^2-y^2=1$.
+
+- Seno hiperbólico
+- Coseno hiperbólico
+- Tangente hiperbólica
+- Argumento seno hiperbólico
+- Argumento coseno hiperbólico
+- Argumento tangente hiperbólica
+
+### Función seno hiperbólico
+
+:::{#def-funcion-seno-hiperbolico}
+## Función seno hiperbólico
+Se define la función *seno hiperbólico* como
+
+$$f(x)=\operatorname{senh}(x)=\frac{e^x-e^{-x}}{2}.$$
+:::
+
+:::{#exm-funcion-seno-hiperbolico}
+![Gráfica de la función seno hiperbólico.](./img/funciones/funcion-seno-hiperbolico){width=400}
+:::
+
+### Propiedades de la función seno hiperbólico
+
+- Su dominio es $\mathbb{R}$.
+- Su imagen es $\mathbb{R}$.
+- Pasa por el punto $(0,0)$, es decir, $\operatorname{senh} 0=0$.
+- Es creciente en todo el dominio.
+- Es una función impar: $\operatorname{senh}(-x)=-\operatorname{senh} x$.
+- No es periódica.
+
+### Función coseno hiperbólico
+
+:::{#def-funcion-coseno-hiperbolico}
+## Función coseno hiperbólico
+Se define la función *coseno hiperbólico* como
+
+$$f(x)=\cosh(x)=\frac{e^x+e^{-x}}{2}.$$
+:::
+
+:::{#exm-funcion-coseno-hiperbolico}
+![Gráfica de la función coseno hiperbólico.](./img/funciones/funcion-coseno-hiperbolico){width=400}
+:::
+
+### Propiedades de la función coseno hiperbólico
+
+- Su dominio es $\mathbb{R}$.
+- Su imagen es el intervalo $[1,\infty)$.
+- Es decreciente en $(-\infty,0]$ y creciente en $[0,\infty)$, por lo que tiene un mínimo en el punto $(0,1)$, es decir, $\cosh 0=1$.
+- Es una función par: $\cosh(-x)=\cosh x$.
+- No es periódica.
+- Su gráfica se conoce como *catenaria*, y es la forma que adopta un cable o cadena colgado por sus dos extremos.
+
+### Función tangente hiperbólica
+
+:::{#def-funcion-tangente-hiperbolica}
+## Función tangente hiperbólica
+Se define la función *tangente hiperbólica* como
+
+$$f(x)=\operatorname{tgh}(x)=\frac{\operatorname{senh}(x)}{\cosh(x)}=\frac{e^x-e^{-x}}{e^x+e^{-x}}.$$
+:::
+
+:::{#exm-funcion-tangente-hiperbolica}
+![Gráfica de la función tangente hiperbólica.](./img/funciones/funcion-tangente-hiperbolica){width=500}
+:::
+
+### Propiedades de la función tangente hiperbólica
+
+- Su dominio es $\mathbb{R}$, ya que el coseno hiperbólico nunca se anula.
+- Su imagen es el intervalo $(-1,1)$.
+- Pasa por el punto $(0,0)$, es decir, $\operatorname{tgh} 0=0$.
+- Es creciente en todo el dominio.
+- Es una función impar: $\operatorname{tgh}(-x)=-\operatorname{tgh} x$.
+- Tiene asíntotas horizontales en $y=-1$ (cuando $x\to-\infty$) e $y=1$ (cuando $x\to\infty$).
+
+### Función argumento seno hiperbólico
+
+:::{#def-funcion-argumento-seno-hiperbolico}
+## Función argumento seno hiperbólico
+Se define la función *argumento seno hiperbólico*,
+
+$$f(x)=\operatorname{argsenh}(x)$$
+
+como la función inversa de la función seno hiperbólico. Puede expresarse mediante logaritmos como
+
+$$\operatorname{argsenh}(x)=\ln\left(x+\sqrt{x^2+1}\right).$$
+:::
+
+:::{#exm-funcion-argumento-seno-hiperbolico}
+![Gráfica de la función argumento seno hiperbólico.](./img/funciones/funcion-argumento-seno-hiperbolico){width=400}
+:::
+
+### Propiedades de la función argumento seno hiperbólico
+
+- Por ser la inversa de la función seno hiperbólico, sus gráficas son simétricas respecto a la bisectriz del primer y tercer cuadrantes. Por tanto:
+  - Su dominio es la imagen de la función seno hiperbólico, es decir $\mathbb{R}$.
+  - Su imagen es el dominio de la función seno hiperbólico, es decir $\mathbb{R}$.
+- Es creciente en todo el dominio.
+- Es una función impar.
+
+### Función argumento coseno hiperbólico
+
+:::{#def-funcion-argumento-coseno-hiperbolico}
+## Función argumento coseno hiperbólico
+Se define la función *argumento coseno hiperbólico*,
+
+$$f(x)=\operatorname{argcosh}(x)$$
+
+como la función inversa de la función coseno hiperbólico. Puede expresarse mediante logaritmos como
+
+$$\operatorname{argcosh}(x)=\ln\left(x+\sqrt{x^2-1}\right).$$
+:::
+
+:::{#exm-funcion-argumento-coseno-hiperbolico}
+![Gráfica de la función argumento coseno hiperbólico.](./img/funciones/funcion-argumento-coseno-hiperbolico){width=400}
+:::
+
+### Propiedades de la función argumento coseno hiperbólico
+
+- Por ser la inversa de la función coseno hiperbólico, sus gráficas son simétricas respecto a la bisectriz del primer y tercer cuadrantes. Por tanto:
+  - Su dominio es la imagen de la función coseno hiperbólico, es decir $[1,\infty)$.
+  - Su imagen es el dominio restringido de la función coseno hiperbólico, es decir $[0,\infty)$. [^4]
+- Pasa por el punto $(1,0)$.
+- Es creciente en todo el dominio.
+
+### Función argumento tangente hiperbólica
+
+:::{#def-funcion-argumento-tangente-hiperbolica}
+## Función argumento tangente hiperbólica
+Se define la función *argumento tangente hiperbólica*,
+
+$$f(x)=\operatorname{argtgh}(x)$$
+
+como la función inversa de la función tangente hiperbólica. Puede expresarse mediante logaritmos como
+
+$$\operatorname{argtgh}(x)=\frac{1}{2}\ln\left(\frac{1+x}{1-x}\right).$$
+:::
+
+:::{#exm-funcion-argumento-tangente-hiperbolica}
+![Gráfica de la función argumento tangente hiperbólica.](./img/funciones/funcion-argumento-tangente-hiperbolica){width=250}
+:::
+
+### Propiedades de la función argumento tangente hiperbólica
+
+- Por ser la inversa de la función tangente hiperbólica, sus gráficas son simétricas respecto a la bisectriz del primer y tercer cuadrantes. Por tanto:
+  - Su dominio es la imagen de la función tangente hiperbólica, es decir $(-1,1)$.
+  - Su imagen es el dominio de la función tangente hiperbólica, es decir $\mathbb{R}$.
+- Es creciente en todo el dominio.
+- Es una función impar.
+- Tiene asíntotas verticales en $x=-1$ y $x=1$.
+
+### Algunas relaciones hiperbólicas
+
+- $\cosh^2 x-\operatorname{senh}^2 x=1$
+- $\cosh x+\operatorname{senh} x=e^x$
+- $\operatorname{senh}(x+y)=\operatorname{senh} x \cosh y+\cosh x \operatorname{senh} y$
+- $\cosh(x+y)=\cosh x \cosh y+\operatorname{senh} x \operatorname{senh} y$
+- $\operatorname{tgh} (x+y)= \dfrac{\operatorname{tgh} x+\operatorname{tgh} y}{1+\operatorname{tgh} x \operatorname{tgh} y}$
+- $\operatorname{senh} 2x=2\operatorname{senh} x\cosh x$
+- $\cosh 2x=\cosh^2 x+\operatorname{senh}^2 x$
+
 **Notas**
 
 [^0]: Para que exista la inversa de la función cuadrática es necesario restringir el dominio a los reales positivos para que sea inyectiva. En tal caso, la inversa es $+\sqrt{x}$.
@@ -632,3 +795,5 @@ como la función inversa de la función tangente.
 [^2]: Para que exista la inversa de la función coseno, es necesario restringir su dominio a $[0,\pi]$ para que sea inyectiva.
 
 [^3]: Para que exista la inversa de la función tangente, es necesario restringir su dominio a $(\pi/2,\pi/2)$ para que sea inyectiva.
+
+[^4]: Para que exista la inversa de la función coseno hiperbólico, es necesario restringir su dominio a $[0,\infty)$ para que sea inyectiva.

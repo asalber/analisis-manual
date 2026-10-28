@@ -877,7 +877,7 @@ $$
 :::
 :::
 
-[![Ejemplo interactivo](/img/logos/logo-geogebra.png)Ejemplo interactivo](https://www.geogebra.org/m/gua3ycdj)
+[![Ejemplo interactivo](/img/logos/logo-geogebra.png)Ejemplo interactivo](https://www.geogebra.org/m/c7tyujfj)
 
 :::{#exm-curvatura-trayectoria}
 Veamos cuál es la curvatura de la espiral que describe la función vectorial $\mathbf{f}(t)=(\cos(t),\operatorname{sen}(t),t)$. Su primera derivada vale $\mathbf{f}'(t)=(-\operatorname{sen}(t),\cos(t),1)$, y su módulo es $|\mathbf{f}'(t)| = \sqrt{(-\operatorname{sen}(t))^2+\cos(t)^2+1^2} = \sqrt{2}$, de manera que el vector tangente unitario es

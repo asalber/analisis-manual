@@ -196,18 +196,18 @@
 \floatname{codelisting}{Listado}
 \newcommand*\listoflistings{\listof{codelisting}{Listado de Listados}}
 \usepackage{amsthm}
-\theoremstyle{plain}
-\newtheorem{corollary}{Corolario}[chapter]
+\theoremstyle{definition}
+\newtheorem{example}{Ejemplo}[chapter]
 \theoremstyle{plain}
 \newtheorem{theorem}{Teorema}[chapter]
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposición}[chapter]
+\theoremstyle{plain}
+\newtheorem{corollary}{Corolario}[chapter]
 \theoremstyle{definition}
 \newtheorem{exercise}{Ejercicio}[chapter]
 \theoremstyle{definition}
 \newtheorem{definition}{Definición}[chapter]
-\theoremstyle{plain}
-\newtheorem{proposition}{Proposición}[chapter]
-\theoremstyle{definition}
-\newtheorem{example}{Ejemplo}[chapter]
 \theoremstyle{remark}
 \AtBeginDocument{\renewcommand*{\proofname}{Prueba}}
 \newtheorem*{remark}{Observación}
@@ -2936,7 +2936,7 @@ natural \(n\in \mathbb{N}\) tal que \(a<n\).
 
 \begin{proof}
 Vamos a demostrarlo por reducción al absurdo. Supongamos que no existe
-\(n\in\mathbb{N}\) tal que \(x<n\). Entonces, \(x\) es una cota superior
+\(n\in\mathbb{N}\) tal que \(a<n\). Entonces, \(a\) es una cota superior
 de \(\mathbb{N}\). Por tanto, por el axioma del supremo existe un número
 \(s=\sup(\mathbb{N})\). Por ser supremo, se cumple que existe un número
 natural \(m\in\mathbb{N}\) tal que \(s-1<m\), pero entonces se tiene que
@@ -6435,6 +6435,376 @@ trigonométricas}\label{algunas-relaciones-trigonomuxe9tricas}
   \(\cos x + \cos y = 2 \cos \dfrac{x+y}{2}\cos\dfrac{x-y}{2}\)
 \item
   \(\cos x - \cos y = -2 \operatorname{sen} \dfrac{x+y}{2}\operatorname{sen}\dfrac{x-y}{2}\)
+\end{itemize}
+
+\section{Funciones hiperbólicas}\label{funciones-hiperbuxf3licas}
+
+Se definen a partir de la función exponencial y guardan muchas analogías
+con las funciones trigonométricas. Su nombre se debe a que, al igual que
+el punto \((\cos t, \operatorname{sen} t)\) recorre la circunferencia
+\(x^2+y^2=1\), el punto \((\cosh t, \operatorname{senh} t)\) recorre la
+rama derecha de la hipérbola \(x^2-y^2=1\).
+
+\begin{itemize}
+\tightlist
+\item
+  Seno hiperbólico
+\item
+  Coseno hiperbólico
+\item
+  Tangente hiperbólica
+\item
+  Argumento seno hiperbólico
+\item
+  Argumento coseno hiperbólico
+\item
+  Argumento tangente hiperbólica
+\end{itemize}
+
+\subsection{Función seno
+hiperbólico}\label{funciuxf3n-seno-hiperbuxf3lico}
+
+\begin{definition}[Función seno
+hiperbólico]\protect\hypertarget{def-funcion-seno-hiperbolico}{}\label{def-funcion-seno-hiperbolico}
+
+Se define la función \emph{seno hiperbólico} como
+
+\[f(x)=\operatorname{senh}(x)=\frac{e^x-e^{-x}}{2}.\]
+
+\end{definition}
+
+\begin{example}[]\protect\hypertarget{exm-funcion-seno-hiperbolico}{}\label{exm-funcion-seno-hiperbolico}
+
+~
+
+\begin{figure}[H]
+
+{\centering \includegraphics[width=4.16667in,height=\textheight,keepaspectratio]{./img/funciones/funcion-seno-hiperbolico.pdf}
+
+}
+
+\caption{Gráfica de la función seno hiperbólico.}
+
+\end{figure}%
+
+\end{example}
+
+\subsection{Propiedades de la función seno
+hiperbólico}\label{propiedades-de-la-funciuxf3n-seno-hiperbuxf3lico}
+
+\begin{itemize}
+\tightlist
+\item
+  Su dominio es \(\mathbb{R}\).
+\item
+  Su imagen es \(\mathbb{R}\).
+\item
+  Pasa por el punto \((0,0)\), es decir, \(\operatorname{senh} 0=0\).
+\item
+  Es creciente en todo el dominio.
+\item
+  Es una función impar:
+  \(\operatorname{senh}(-x)=-\operatorname{senh} x\).
+\item
+  No es periódica.
+\end{itemize}
+
+\subsection{Función coseno
+hiperbólico}\label{funciuxf3n-coseno-hiperbuxf3lico}
+
+\begin{definition}[Función coseno
+hiperbólico]\protect\hypertarget{def-funcion-coseno-hiperbolico}{}\label{def-funcion-coseno-hiperbolico}
+
+Se define la función \emph{coseno hiperbólico} como
+
+\[f(x)=\cosh(x)=\frac{e^x+e^{-x}}{2}.\]
+
+\end{definition}
+
+\begin{example}[]\protect\hypertarget{exm-funcion-coseno-hiperbolico}{}\label{exm-funcion-coseno-hiperbolico}
+
+~
+
+\begin{figure}[H]
+
+{\centering \includegraphics[width=4.16667in,height=\textheight,keepaspectratio]{./img/funciones/funcion-coseno-hiperbolico.pdf}
+
+}
+
+\caption{Gráfica de la función coseno hiperbólico.}
+
+\end{figure}%
+
+\end{example}
+
+\subsection{Propiedades de la función coseno
+hiperbólico}\label{propiedades-de-la-funciuxf3n-coseno-hiperbuxf3lico}
+
+\begin{itemize}
+\tightlist
+\item
+  Su dominio es \(\mathbb{R}\).
+\item
+  Su imagen es el intervalo \([1,\infty)\).
+\item
+  Es decreciente en \((-\infty,0]\) y creciente en \([0,\infty)\), por
+  lo que tiene un mínimo en el punto \((0,1)\), es decir, \(\cosh 0=1\).
+\item
+  Es una función par: \(\cosh(-x)=\cosh x\).
+\item
+  No es periódica.
+\item
+  Su gráfica se conoce como \emph{catenaria}, y es la forma que adopta
+  un cable o cadena colgado por sus dos extremos.
+\end{itemize}
+
+\subsection{Función tangente
+hiperbólica}\label{funciuxf3n-tangente-hiperbuxf3lica}
+
+\begin{definition}[Función tangente
+hiperbólica]\protect\hypertarget{def-funcion-tangente-hiperbolica}{}\label{def-funcion-tangente-hiperbolica}
+
+Se define la función \emph{tangente hiperbólica} como
+
+\[f(x)=\operatorname{tgh}(x)=\frac{\operatorname{senh}(x)}{\cosh(x)}=\frac{e^x-e^{-x}}{e^x+e^{-x}}.\]
+
+\end{definition}
+
+\begin{example}[]\protect\hypertarget{exm-funcion-tangente-hiperbolica}{}\label{exm-funcion-tangente-hiperbolica}
+
+~
+
+\begin{figure}[H]
+
+{\centering \includegraphics[width=5.20833in,height=\textheight,keepaspectratio]{./img/funciones/funcion-tangente-hiperbolica.pdf}
+
+}
+
+\caption{Gráfica de la función tangente hiperbólica.}
+
+\end{figure}%
+
+\end{example}
+
+\subsection{Propiedades de la función tangente
+hiperbólica}\label{propiedades-de-la-funciuxf3n-tangente-hiperbuxf3lica}
+
+\begin{itemize}
+\tightlist
+\item
+  Su dominio es \(\mathbb{R}\), ya que el coseno hiperbólico nunca se
+  anula.
+\item
+  Su imagen es el intervalo \((-1,1)\).
+\item
+  Pasa por el punto \((0,0)\), es decir, \(\operatorname{tgh} 0=0\).
+\item
+  Es creciente en todo el dominio.
+\item
+  Es una función impar:
+  \(\operatorname{tgh}(-x)=-\operatorname{tgh} x\).
+\item
+  Tiene asíntotas horizontales en \(y=-1\) (cuando \(x\to-\infty\)) e
+  \(y=1\) (cuando \(x\to\infty\)).
+\end{itemize}
+
+\subsection{Función argumento seno
+hiperbólico}\label{funciuxf3n-argumento-seno-hiperbuxf3lico}
+
+\begin{definition}[Función argumento seno
+hiperbólico]\protect\hypertarget{def-funcion-argumento-seno-hiperbolico}{}\label{def-funcion-argumento-seno-hiperbolico}
+
+Se define la función \emph{argumento seno hiperbólico},
+
+\[f(x)=\operatorname{argsenh}(x)\]
+
+como la función inversa de la función seno hiperbólico. Puede expresarse
+mediante logaritmos como
+
+\[\operatorname{argsenh}(x)=\ln\left(x+\sqrt{x^2+1}\right).\]
+
+\end{definition}
+
+\begin{example}[]\protect\hypertarget{exm-funcion-argumento-seno-hiperbolico}{}\label{exm-funcion-argumento-seno-hiperbolico}
+
+~
+
+\begin{figure}[H]
+
+{\centering \includegraphics[width=4.16667in,height=\textheight,keepaspectratio]{./img/funciones/funcion-argumento-seno-hiperbolico.pdf}
+
+}
+
+\caption{Gráfica de la función argumento seno hiperbólico.}
+
+\end{figure}%
+
+\end{example}
+
+\subsection{Propiedades de la función argumento seno
+hiperbólico}\label{propiedades-de-la-funciuxf3n-argumento-seno-hiperbuxf3lico}
+
+\begin{itemize}
+\tightlist
+\item
+  Por ser la inversa de la función seno hiperbólico, sus gráficas son
+  simétricas respecto a la bisectriz del primer y tercer cuadrantes. Por
+  tanto:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Su dominio es la imagen de la función seno hiperbólico, es decir
+    \(\mathbb{R}\).
+  \item
+    Su imagen es el dominio de la función seno hiperbólico, es decir
+    \(\mathbb{R}\).
+  \end{itemize}
+\item
+  Es creciente en todo el dominio.
+\item
+  Es una función impar.
+\end{itemize}
+
+\subsection{Función argumento coseno
+hiperbólico}\label{funciuxf3n-argumento-coseno-hiperbuxf3lico}
+
+\begin{definition}[Función argumento coseno
+hiperbólico]\protect\hypertarget{def-funcion-argumento-coseno-hiperbolico}{}\label{def-funcion-argumento-coseno-hiperbolico}
+
+Se define la función \emph{argumento coseno hiperbólico},
+
+\[f(x)=\operatorname{argcosh}(x)\]
+
+como la función inversa de la función coseno hiperbólico. Puede
+expresarse mediante logaritmos como
+
+\[\operatorname{argcosh}(x)=\ln\left(x+\sqrt{x^2-1}\right).\]
+
+\end{definition}
+
+\begin{example}[]\protect\hypertarget{exm-funcion-argumento-coseno-hiperbolico}{}\label{exm-funcion-argumento-coseno-hiperbolico}
+
+~
+
+\begin{figure}[H]
+
+{\centering \includegraphics[width=4.16667in,height=\textheight,keepaspectratio]{./img/funciones/funcion-argumento-coseno-hiperbolico.pdf}
+
+}
+
+\caption{Gráfica de la función argumento coseno hiperbólico.}
+
+\end{figure}%
+
+\end{example}
+
+\subsection{Propiedades de la función argumento coseno
+hiperbólico}\label{propiedades-de-la-funciuxf3n-argumento-coseno-hiperbuxf3lico}
+
+\begin{itemize}
+\tightlist
+\item
+  Por ser la inversa de la función coseno hiperbólico, sus gráficas son
+  simétricas respecto a la bisectriz del primer y tercer cuadrantes. Por
+  tanto:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Su dominio es la imagen de la función coseno hiperbólico, es decir
+    \([1,\infty)\).
+  \item
+    Su imagen es el dominio restringido de la función coseno
+    hiperbólico, es decir \([0,\infty)\). \footnote{Para que exista la
+      inversa de la función coseno hiperbólico, es necesario restringir
+      su dominio a \([0,\infty)\) para que sea inyectiva.}
+  \end{itemize}
+\item
+  Pasa por el punto \((1,0)\).
+\item
+  Es creciente en todo el dominio.
+\end{itemize}
+
+\subsection{Función argumento tangente
+hiperbólica}\label{funciuxf3n-argumento-tangente-hiperbuxf3lica}
+
+\begin{definition}[Función argumento tangente
+hiperbólica]\protect\hypertarget{def-funcion-argumento-tangente-hiperbolica}{}\label{def-funcion-argumento-tangente-hiperbolica}
+
+Se define la función \emph{argumento tangente hiperbólica},
+
+\[f(x)=\operatorname{argtgh}(x)\]
+
+como la función inversa de la función tangente hiperbólica. Puede
+expresarse mediante logaritmos como
+
+\[\operatorname{argtgh}(x)=\frac{1}{2}\ln\left(\frac{1+x}{1-x}\right).\]
+
+\end{definition}
+
+\begin{example}[]\protect\hypertarget{exm-funcion-argumento-tangente-hiperbolica}{}\label{exm-funcion-argumento-tangente-hiperbolica}
+
+~
+
+\begin{figure}[H]
+
+{\centering \includegraphics[width=2.60417in,height=\textheight,keepaspectratio]{./img/funciones/funcion-argumento-tangente-hiperbolica.pdf}
+
+}
+
+\caption{Gráfica de la función argumento tangente hiperbólica.}
+
+\end{figure}%
+
+\end{example}
+
+\subsection{Propiedades de la función argumento tangente
+hiperbólica}\label{propiedades-de-la-funciuxf3n-argumento-tangente-hiperbuxf3lica}
+
+\begin{itemize}
+\tightlist
+\item
+  Por ser la inversa de la función tangente hiperbólica, sus gráficas
+  son simétricas respecto a la bisectriz del primer y tercer cuadrantes.
+  Por tanto:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Su dominio es la imagen de la función tangente hiperbólica, es decir
+    \((-1,1)\).
+  \item
+    Su imagen es el dominio de la función tangente hiperbólica, es decir
+    \(\mathbb{R}\).
+  \end{itemize}
+\item
+  Es creciente en todo el dominio.
+\item
+  Es una función impar.
+\item
+  Tiene asíntotas verticales en \(x=-1\) y \(x=1\).
+\end{itemize}
+
+\subsection{Algunas relaciones
+hiperbólicas}\label{algunas-relaciones-hiperbuxf3licas}
+
+\begin{itemize}
+\tightlist
+\item
+  \(\cosh^2 x-\operatorname{senh}^2 x=1\)
+\item
+  \(\cosh x+\operatorname{senh} x=e^x\)
+\item
+  \(\operatorname{senh}(x+y)=\operatorname{senh} x \cosh y+\cosh x \operatorname{senh} y\)
+\item
+  \(\cosh(x+y)=\cosh x \cosh y+\operatorname{senh} x \operatorname{senh} y\)
+\item
+  \(\operatorname{tgh} (x+y)= \dfrac{\operatorname{tgh} x+\operatorname{tgh} y}{1+\operatorname{tgh} x \operatorname{tgh} y}\)
+\item
+  \(\operatorname{senh} 2x=2\operatorname{senh} x\cosh x\)
+\item
+  \(\cosh 2x=\cosh^2 x+\operatorname{senh}^2 x\)
 \end{itemize}
 
 \textbf{Notas}
@@ -15487,7 +15857,7 @@ que,
 \end{gathered}
 \]
 
-lo cual es cierto \(\forall n\in\mathbb{N}\), por que, en particular,
+lo cual es cierto \(\forall n\in\mathbb{N}\), porque, en particular,
 \(n+1\geq n+\frac{1}{n}\).
 
 Por otro lado,
@@ -15735,8 +16105,8 @@ funcional]\protect\hypertarget{def-serie-funcional}{}\label{def-serie-funcional}
 Dada una sucesión de funciones \((f_n)_{n=1}^\infty\), se llama
 \emph{serie de funciones} o \emph{serie funcional} de término general
 \(f_n\) a la sucesión \((F_n)_{n=1}^\infty\), cuyos términos se obtienen
-sumando consecutivamente las \(n\) primeras funciones de
-\((f_n)_{n=1}^\infty\), es decir,
+sumando las \(n\) primeras funciones de \((f_n)_{n=1}^\infty\), es
+decir,
 
 \[
 (F_n)_{n=1}^\infty= \left(\sum_{i=1}^nf_i\right)_{n=1}^\infty.
@@ -18894,7 +19264,7 @@ Y por tanto,
 
 \end{tcolorbox}
 
-\href{https://www.geogebra.org/m/gua3ycdj}{\pandocbounded{\includegraphics[keepaspectratio,alt={Ejemplo interactivo}]{img/logos/logo-geogebra.png}}Ejemplo
+\href{https://www.geogebra.org/m/c7tyujfj}{\pandocbounded{\includegraphics[keepaspectratio,alt={Ejemplo interactivo}]{img/logos/logo-geogebra.png}}Ejemplo
 interactivo}
 
 \begin{example}[]\protect\hypertarget{exm-curvatura-trayectoria}{}\label{exm-curvatura-trayectoria}
