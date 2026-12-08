@@ -1,5 +1,5 @@
 ---
-title: Análisis de campos vectoriales
+title: Campos vectoriales
 crossref:
     chapters: true
 lang: es

@@ -1,5 +1,5 @@
 ---
-title: Análisis de funciones vectoriales
+title: Funciones vectoriales
 crossref:
     chapters: true
 lang: es
