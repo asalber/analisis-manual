@@ -64,26 +64,14 @@ donde $m_{ij}$ y $M_{ij}$ son el ínfimo y el supremo de $\{f(x,y): (x,y)\in [x_
 
 Gráficamente, si $f(x,y)$ es una función positiva en $I$, la suma inferior se puede interpretar como la suma de los volúmenes de los prismas de base rectangular con lados $[x_{i-1},x_i]$ y $[y_{j-1},y_j]$ y altura $m_{ij}$.
 
-:::{.content-visible when-format="html"}
-![Suma inferior de Riemann en $\mathbb{R}^2$](img/integrales-funciones-varias-variables/suma-riemann-funcion-varias-variables.svg)
-:::
-
-:::{.content-visible unless-format="html"}
-![Suma inferior de Riemann en $\mathbb{R}^2$](img/integrales-funciones-varias-variables/suma-riemann-funcion-varias-variables.pdf)
-:::
+![Suma inferior de Riemann en $\mathbb{R}^2$](img/integrales-funciones-varias-variables/suma-riemann-funcion-varias-variables)
 
 :::{#exm-sumas-riemann}
 Veamos cómo calcular las sumas de Riemann de la función $f(x,y)=x^2y$ en el rectángulo $[0,1]\times [0,1]$ para la partición $P=\{0, 0.5, 1\}\times \{0, 0.5, 1\}$
 
 Esta partición descompone el intervalo bidimensional $[0,1]\times [0,1]$$ en $4$ rectángulos (en realidad cuadrados) como los que se ven la siguiente figura. 
 
-:::{.content-visible when-format="html"}
-![Partición del intervalo $[0,1]\times [0,1]$ en 4 subintervalos.](img/integrales-funciones-varias-variables/particion-intervalo-bidimensional.svg){width=200}
-:::
-
-:::{.content-visible unless-format="html"}
-![Partición del intervalo $[0,1]\times [0,1]$ en 4 subintervalos.](img/integrales-funciones-varias-variables/particion-intervalo-bidimensional.pdf)
-:::
+![Partición del intervalo $[0,1]\times [0,1]$ en 4 subintervalos.](img/integrales-funciones-varias-variables/particion-intervalo-bidimensional){width=200}
 
 Como $f$ es creciente tanto en $x$ como en $y$ en el intervalo $I$, alcanzará el mínimo en el extremo inferior izquierdo de cada subintervalo  y el máximo en el extremo superior derecho. Por tanto, la suma inferior de Riemann es
 
@@ -402,13 +390,7 @@ $$
 :::{#exm-integral-region-irregular}
 Veamos cómo calcular la integral doble de la función $f(x,y)=xy$ sobre la región encerrada entre las curvas $y=x$ e $y=x^2$. La región encerrada entre las curvas se muestra en el siguiente gráfico. 
 
-:::{.content-visible when-format="html"}
-![Región comprendida entre las curvas $y=x$ e $y=x^2$.](img/integrales-funciones-varias-variables/region-irregular.svg){width=200}
-:::
-
-:::{.content-visible unless-format="html"}
-![Región comprendida entre las curvas $y=x$ e $y=x^2$.](img/integrales-funciones-varias-variables/region-irregular.pdf)
-:::
+![Región comprendida entre las curvas $y=x$ e $y=x^2$.](img/integrales-funciones-varias-variables/region-irregular){width=200}
 
 Esta región puede expresarse como $R=\{(x,y)\in \mathbb{R}^2: 0\leq x\leq 1, x^2\leq y\leq x\}$, por lo que la integral doble de $f$ sobre esta región puede calcularse mediante la integral iterada
 
@@ -457,7 +439,7 @@ Sin embargo, la función $e^{-y^2}$ no tiene primitiva elemental, por lo que nec
 
 ## Integrales dobles en coordenadas polares
 
-Al que igual que se vio en la @sec-integrales-coordenadas-polares, para integrar determinadas funciones es preferible hacer un cambio a coordenadas polares. Recordemos que para pasar de coordenadas cartesianas $(x,y)$ a coordenadas polares $(r,\theta)$ se utilizan las fórmulas
+Al igual que se vio en la @sec-integrales-coordenadas-polares, para integrar determinadas funciones es preferible hacer un cambio a coordenadas polares. Recordemos que para pasar de coordenadas cartesianas $(x,y)$ a coordenadas polares $(r,\theta)$ se utilizan las fórmulas
 
 $$
 r = \sqrt{x^2 + y^2} \qquad \theta = \operatorname{arcsin}\left(\frac{y}{\sqrt{x^2+y^2}}\right) = \operatorname{arccos}\left(\frac{x}{\sqrt{x^2+y^2}}\right),
@@ -471,13 +453,7 @@ $$
 
 En coordenadas polares un intervalo bidimensional $I=[a,b]\times[\alpha,\beta]$ define un sector de disco como el que se muestra a continuación.
 
-:::{.content-visible when-format="html"}
-![Intervalo bidimensional en coordenadas polares.](img/integrales-funciones-varias-variables/intervalo-bidimensional-polar.svg){width=300}
-:::
-
-:::{.content-visible unless-format="html"}
-![Intervalo bidimensional en coordenadas polares.](img/integrales-funciones-varias-variables/intervalo-bidimensional-polar.pdf)
-:::
+![Intervalo bidimensional en coordenadas polares.](img/integrales-funciones-varias-variables/intervalo-bidimensional-polar){width=300}
 
 Si la función $f(x,y)$ es continua sobre un intervalo polar $I=[a,b]\times[\alpha,\beta]$ con $\beta-\alpha\leq 2\pi$, la integral doble de $f$ sobre esta región se puede calcular mediante la integral iterada
 

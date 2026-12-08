@@ -902,7 +902,7 @@ x^3-3x+2 &= (x+2)(x-1)^2,\\
 x^4-4x+3 &= (x^2+2x+3)(x-1)^2.
 \end{align*}
 
-Como el factor $(x-1)^2$ es común, podemos simplificar la función en el cálculo del límite:[^1] 
+Como el factor $(x-1)^2$ es común, podemos simplificar la función en el cálculo del límite:[^simplificacion-limite] 
 
 $$
 \lim_{x\to 1}\frac{x^3-3x+2}{x^4-4x+3} = \lim_{x\to 1}\frac{(x+2)(x-1)^2}{(x^2+2x+3)(x-1)^2} = \lim_{x\to 1}\frac{(x+2)}{(x^2+2x+3)} =\frac{3}{6}=0.5.
@@ -1604,4 +1604,4 @@ Como $f$ es continua en $A$, $\lim_{k\to\infty}f(x_{n_k})=f(c)$ y $\lim_{k\to\in
 
 **Notas**
 
-[^1]: Se pude simplificar porque aunque $x\to 1$, $x\neq 1$ y por tanto el denominador no se anula.
+[^simplificacion-limite]: Se puede simplificar porque aunque $x\to 1$, $x\neq 1$ y por tanto el denominador no se anula.

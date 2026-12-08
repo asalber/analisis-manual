@@ -566,7 +566,7 @@ como la función inversa de la función seno.
 
 - Por ser la inversa de la función seno, sus gráficas son simétricas respecto a la bisectriz del primer y tercer cuadrantes. Por tanto:
   - Su dominio es la imagen de la función seno, es decir $[-1,1]$.
-  - Su imagen es el dominio restringido de la función seno, es decir $[-\pi/2,\pi/2]$.[^1]
+  - Su imagen es el dominio restringido de la función seno, es decir $[-\pi/2,\pi/2]$.[^arcoseno-dominio]
 - Es creciente en todo el dominio.
 
 ### Función arcocoseno
@@ -790,7 +790,7 @@ $$\operatorname{argtgh}(x)=\frac{1}{2}\ln\left(\frac{1+x}{1-x}\right).$$
 
 [^0]: Para que exista la inversa de la función cuadrática es necesario restringir el dominio a los reales positivos para que sea inyectiva. En tal caso, la inversa es $+\sqrt{x}$.
 
-[^1]: Para que exista la inversa de la función seno, es necesario restringir su dominio a $[-\pi/2,\pi/2]$ para que sea inyectiva.
+[^arcoseno-dominio]: Para que exista la inversa de la función seno, es necesario restringir su dominio a $[-\pi/2,\pi/2]$ para que sea inyectiva.
 
 [^2]: Para que exista la inversa de la función coseno, es necesario restringir su dominio a $[0,\pi]$ para que sea inyectiva.
 
