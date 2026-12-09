@@ -196,18 +196,18 @@
 \floatname{codelisting}{Listado}
 \newcommand*\listoflistings{\listof{codelisting}{Listado de Listados}}
 \usepackage{amsthm}
-\theoremstyle{definition}
-\newtheorem{example}{Ejemplo}[chapter]
 \theoremstyle{plain}
 \newtheorem{theorem}{Teorema}[chapter]
 \theoremstyle{plain}
-\newtheorem{proposition}{Proposición}[chapter]
+\newtheorem{corollary}{Corolario}[chapter]
 \theoremstyle{definition}
 \newtheorem{definition}{Definición}[chapter]
 \theoremstyle{definition}
 \newtheorem{exercise}{Ejercicio}[chapter]
+\theoremstyle{definition}
+\newtheorem{example}{Ejemplo}[chapter]
 \theoremstyle{plain}
-\newtheorem{corollary}{Corolario}[chapter]
+\newtheorem{proposition}{Proposición}[chapter]
 \theoremstyle{remark}
 \AtBeginDocument{\renewcommand*{\proofname}{Prueba}}
 \newtheorem*{remark}{Observación}
@@ -25461,6 +25461,19 @@ la integral de línea se suele denotar
 
 \end{definition}
 
+\begin{figure}[H]
+
+{\centering \includegraphics[width=5.20833in,height=\textheight,keepaspectratio]{img/campos-vectoriales/integral-linea.pdf}
+
+}
+
+\caption{Integral de línea de un campo vectorial \(\mathbf{F}\) a lo
+largo de una curva \(C\). En cada punto de la curva solo contribuye la
+componente tangencial del campo,
+\((\mathbf{F}\cdot\mathbf{T})\mathbf{T}\).}
+
+\end{figure}%
+
 Si \(\mathbf{T}(t) = \frac{\mathbf{r}'(t)}{|\mathbf{r}'(t)|}\) es el
 vector tangente unitario (Definición~\ref{def-vector-tangente-unitario})
 y recordamos que \(ds=|\mathbf{r}'(t)|\,dt\), se tiene
@@ -25916,6 +25929,18 @@ la integral de superficie
 donde \(dS\) es el elemento de área de la superficie.
 
 \end{definition}
+
+\begin{figure}[H]
+
+{\centering \includegraphics[width=4.16667in,height=\textheight,keepaspectratio]{img/campos-vectoriales/integral-superficie.pdf}
+
+}
+
+\caption{Flujo de un campo vectorial \(\mathbf{F}\) a través de una
+superficie \(S\). En cada elemento de área \(dS\) solo contribuye la
+componente normal del campo, \((\mathbf{F}\cdot\mathbf{n})\mathbf{n}\).}
+
+\end{figure}%
 
 Cuando estudiamos el cálculo del área de una superficie con integrales
 dobles, vimos que si la superficie \(S\) es la gráfica de una función

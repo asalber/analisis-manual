@@ -1507,6 +1507,12 @@ x^2+g'(y) = x^2+2y \Rightarrow g'(y) = 2y \Rightarrow g(y) = y^2+C.
 \]</span></p>
 <p>Si la curva <span class="math inline">\(C\)</span> es cerrada, es decir, <span class="math inline">\(\mathbf{r}(a)=\mathbf{r}(b)\)</span>, la integral de línea se suele denotar <span class="math inline">\(\oint_C \mathbf{F}\cdot d\mathbf{r}\)</span> y se llama <em>circulación</em> de <span class="math inline">\(\mathbf{F}\)</span> a lo largo de <span class="math inline">\(C\)</span>.</p>
 </div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/campos-vectoriales/integral-linea.svg" class="img-fluid figure-img" width="500"></p>
+<figcaption>Integral de línea de un campo vectorial <span class="math inline">\(\mathbf{F}\)</span> a lo largo de una curva <span class="math inline">\(C\)</span>. En cada punto de la curva solo contribuye la componente tangencial del campo, <span class="math inline">\((\mathbf{F}\cdot\mathbf{T})\mathbf{T}\)</span>.</figcaption>
+</figure>
+</div>
 <p>Si <span class="math inline">\(\mathbf{T}(t) = \frac{\mathbf{r}'(t)}{|\mathbf{r}'(t)|}\)</span> es el vector tangente unitario (<a href="12-funciones-vectoriales.html#def-vector-tangente-unitario" class="quarto-xref">Definición&nbsp;<span>11.17</span></a>) y recordamos que <span class="math inline">\(ds=|\mathbf{r}'(t)|\,dt\)</span>, se tiene</p>
 <p><span class="math display">\[
 \int_C \mathbf{F}\cdot d\mathbf{r} = \int_a^b \mathbf{F}(\mathbf{r}(t))\cdot\frac{\mathbf{r}'(t)}{|\mathbf{r}'(t)|}|\mathbf{r}'(t)|\,dt = \int_C \mathbf{F}\cdot\mathbf{T}\,ds,
@@ -1738,6 +1744,12 @@ Nota
 \int_S \mathbf{F}\cdot\mathbf{n}\,dS,
 \]</span></p>
 <p>donde <span class="math inline">\(dS\)</span> es el elemento de área de la superficie.</p>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/campos-vectoriales/integral-superficie.svg" class="img-fluid figure-img" width="400"></p>
+<figcaption>Flujo de un campo vectorial <span class="math inline">\(\mathbf{F}\)</span> a través de una superficie <span class="math inline">\(S\)</span>. En cada elemento de área <span class="math inline">\(dS\)</span> solo contribuye la componente normal del campo, <span class="math inline">\((\mathbf{F}\cdot\mathbf{n})\mathbf{n}\)</span>.</figcaption>
+</figure>
 </div>
 <p>Cuando estudiamos el cálculo del área de una superficie con integrales dobles, vimos que si la superficie <span class="math inline">\(S\)</span> es la gráfica de una función <span class="math inline">\(z=f(x,y)\)</span> con derivadas parciales continuas sobre una región <span class="math inline">\(R\)</span>, el elemento de área es <span class="math inline">\(dS = \sqrt{f'_x(x,y)^2+f'_y(x,y)^2+1}\,dA\)</span>, y el vector <span class="math inline">\((-f'_x, -f'_y, 1)\)</span> es normal a la superficie y apunta hacia arriba. Por tanto, si orientamos la superficie hacia arriba,</p>
 <p><span class="math display">\[

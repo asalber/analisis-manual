@@ -1059,6 +1059,8 @@ $$
 Si la curva $C$ es cerrada, es decir, $\mathbf{r}(a)=\mathbf{r}(b)$, la integral de línea se suele denotar $\oint_C \mathbf{F}\cdot d\mathbf{r}$ y se llama _circulación_ de $\mathbf{F}$ a lo largo de $C$.
 :::
 
+![Integral de línea de un campo vectorial $\mathbf{F}$ a lo largo de una curva $C$. En cada punto de la curva solo contribuye la componente tangencial del campo, $(\mathbf{F}\cdot\mathbf{T})\mathbf{T}$.](img/campos-vectoriales/integral-linea){width=500}
+
 Si $\mathbf{T}(t) = \frac{\mathbf{r}'(t)}{|\mathbf{r}'(t)|}$ es el vector tangente unitario (@def-vector-tangente-unitario) y recordamos que $ds=|\mathbf{r}'(t)|\,dt$, se tiene
 
 $$
@@ -1309,6 +1311,8 @@ $$
 
 donde $dS$ es el elemento de área de la superficie.
 :::
+
+![Flujo de un campo vectorial $\mathbf{F}$ a través de una superficie $S$. En cada elemento de área $dS$ solo contribuye la componente normal del campo, $(\mathbf{F}\cdot\mathbf{n})\mathbf{n}$.](img/campos-vectoriales/integral-superficie){width=400}
 
 Cuando estudiamos el cálculo del área de una superficie con integrales dobles, vimos que si la superficie $S$ es la gráfica de una función $z=f(x,y)$ con derivadas parciales continuas sobre una región $R$, el elemento de área es $dS = \sqrt{f'_x(x,y)^2+f'_y(x,y)^2+1}\,dA$, y el vector $(-f'_x, -f'_y, 1)$ es normal a la superficie y apunta hacia arriba. Por tanto, si orientamos la superficie hacia arriba,
 
