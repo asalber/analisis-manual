@@ -1044,7 +1044,7 @@ Integrando la primera componente respecto de $x$ se tiene $f(x,y,z)=xyz+g(y,z)$.
 
 ## Integrales de línea de campos vectoriales
 
-En la @def-integral-de-curva vimos cómo integrar un campo escalar a lo largo de una curva. Cuando lo que tenemos es un campo vectorial, por ejemplo una fuerza, y queremos calcular el trabajo que realiza sobre una partícula que se mueve a lo largo de una curva, lo que interesa no es el campo en sí, sino su componente en la dirección del movimiento.
+En la @def-integral-linea-campo-escalar vimos cómo integrar un campo escalar a lo largo de una curva. Cuando lo que tenemos es un campo vectorial, por ejemplo una fuerza, y queremos calcular el trabajo que realiza sobre una partícula que se mueve a lo largo de una curva, lo que interesa no es el campo en sí, sino su componente en la dirección del movimiento.
 
 Recordemos que si una fuerza constante $\mathbf{F}$ desplaza un objeto a lo largo de un segmento dado por el vector $\mathbf{d}$, el trabajo realizado es $W=\mathbf{F}\cdot\mathbf{d}$. Si la fuerza varía de un punto a otro y la trayectoria es una curva $C$ dada por una función vectorial suave $\mathbf{r}(t)$, $t\in[a,b]$, podemos tomar una partición $\{t_0=a, t_1, \ldots, t_n=b\}$ y aproximar el trabajo sobre cada tramo por $\mathbf{F}(\mathbf{r}(t_i))\cdot\Delta\mathbf{r}_i$, con $\Delta\mathbf{r}_i = \mathbf{r}(t_i)-\mathbf{r}(t_{i-1}) \approx \mathbf{r}'(t_i)\Delta t_i$. Sumando estas aproximaciones y tomando el límite cuando la partición se hace cada vez más fina, se llega a la siguiente definición.
 
@@ -1067,7 +1067,7 @@ $$
 \int_C \mathbf{F}\cdot d\mathbf{r} = \int_a^b \mathbf{F}(\mathbf{r}(t))\cdot\frac{\mathbf{r}'(t)}{|\mathbf{r}'(t)|}|\mathbf{r}'(t)|\,dt = \int_C \mathbf{F}\cdot\mathbf{T}\,ds,
 $$
 
-es decir, la integral de línea de un campo vectorial es la integral de curva del campo escalar $\mathbf{F}\cdot\mathbf{T}$, que es la componente tangencial de $\mathbf{F}$ a lo largo de la curva.
+es decir, la integral de línea de un campo vectorial es la integral de línea del campo escalar $\mathbf{F}\cdot\mathbf{T}$, que es la componente tangencial de $\mathbf{F}$ a lo largo de la curva.
 
 Cuando $\mathbf{F}=(P,Q,R)$ y $\mathbf{r}(t) = (x(t),y(t),z(t))$, como $d\mathbf{r} = (dx, dy, dz) = (x'(t), y'(t), z'(t))\,dt$, también se usa la notación
 
@@ -1311,6 +1311,8 @@ $$
 
 donde $dS$ es el elemento de área de la superficie.
 :::
+
+Es decir, el flujo de un campo vectorial es la integral de superficie (@def-integral-superficie-campo-escalar) del campo escalar $\mathbf{F}\cdot\mathbf{n}$, que es la componente normal de $\mathbf{F}$ sobre la superficie.
 
 ![Flujo de un campo vectorial $\mathbf{F}$ a través de una superficie $S$. En cada elemento de área $dS$ solo contribuye la componente normal del campo, $(\mathbf{F}\cdot\mathbf{n})\mathbf{n}$.](img/campos-vectoriales/integral-superficie){width=400}
 
